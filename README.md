@@ -1,4 +1,6 @@
 # Thrum
+<img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/f1c46191-2707-4c8a-9565-44ffa4c7bf7e" />
+<img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/de6b2ed0-37ff-43ce-a9f2-255492b0e0b7" />
 
 A premium-looking system monitor for Windows, macOS and Linux. CPU, RAM, GPU, storage, network, top processes and battery (laptops only) in a dark, glassy dashboard.
 
